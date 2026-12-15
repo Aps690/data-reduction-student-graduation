@@ -39,8 +39,8 @@ Accuracy tertinggi dicapai Decision Tree dengan Weight by Information Gain
 
 ## Cara membuka file proses
 1. Buka Altair AI Studio.
-2. Import file `.rmp` dari folder `process/`.
-3. Arahkan operator *Read Excel* ke dataset kelulusan mahasiswa milikmu sendiri.
+2. Import file `.rmp`
+3. Arahkan operator *Read Excel* ke dataset kelulusan mahasiswa
 
 ## Penulis
 Andika Putra Susiawan
