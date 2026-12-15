@@ -1,6 +1,6 @@
 # Data Reduction: Prediksi Kelulusan Mahasiswa
 
-Tugas mata kuliah Machine Learning (pertemuan ke-13) tentang Data Reduction.
+Tugas mata kuliah Machine Learning tentang Data Reduction.
 Repository ini berisi laporan dan file proses yang dibuat dengan Altair AI Studio
 pada data kelulusan mahasiswa.
 
