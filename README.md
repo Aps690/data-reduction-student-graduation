@@ -44,4 +44,3 @@ Accuracy tertinggi dicapai Decision Tree dengan Weight by Information Gain
 
 ## Penulis
 Andika Putra Susiawan
-Rekayasa Perangkat Lunak
